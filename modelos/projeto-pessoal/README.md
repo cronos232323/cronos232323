@@ -1,6 +1,6 @@
-# Projeto pessoal Cronos23
+# Modelo de projeto pessoal
 
-Base de organização para um novo projeto pessoal de Claudecir Marcelo Junior.
+Base de organização para iniciar um projeto pessoal em um repositório privado.
 
 **Estado:** preparação. Este modelo não contém uma aplicação implementada nem representa um produto lançado.
 
