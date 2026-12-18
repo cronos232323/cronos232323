@@ -1,10 +1,12 @@
 <p align="center">
-  <img src="assets/jr23-logo-github.png" width="180" alt="JR23 — sites e sistemas web" />
+  <a href="https://www.jr23.com.br/">
+    <img src="assets/banner-jr23-github.png" width="100%" alt="JR23 — sites e sistemas web para negócios, computadores e redes em Criciúma, SC." />
+  </a>
 </p>
 
-<h1 align="center">Claudecir Marcelo Junior</h1>
+# Claudecir Marcelo Junior
 
-<p align="center"><strong>JR23 · Sites e sistemas web</strong><br>Criciúma, SC</p>
+**JR23 · Sites e sistemas web · Criciúma, SC**
 
 Desenvolvo sites e sistemas web para negócios e ajudo a organizar computadores, redes e a infraestrutura de TI. Na JR23, começo entendendo a necessidade e proponho uma solução clara, prática e possível de manter.
 
@@ -35,4 +37,3 @@ Desenvolvo sites e sistemas web para negócios e ajudo a organizar computadores,
 4. Confiro o resultado e organizo a entrega para facilitar a continuidade.
 
 <p align="center"><sub>JR23 · Desenvolvimento web · Criciúma, SC</sub></p>
-

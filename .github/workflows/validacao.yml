@@ -22,5 +22,5 @@ jobs:
         with:
           node-version: '24'
           package-manager-cache: false
-      - name: Conferir documentos, imagens e banner
+      - name: Conferir referências, imagens e capa JR23
         run: node scripts/verify-profile.mjs

@@ -1,7 +1,7 @@
 # Verificações do perfil
 
-O GitHub Actions confere referências locais dos documentos, a presença das imagens e propriedades estruturais do banner. Execute `node scripts/verify-profile.mjs` na raiz do repositório para repetir a checagem.
+O GitHub Actions confere as referências locais usadas pela apresentação, verifica a presença dos recursos visuais e valida as dimensões do banner e do logo JR23. Execute `node scripts/verify-profile.mjs` na raiz do repositório para repetir a checagem.
 
-As ações têm somente leitura do conteúdo e não publicam sites. Links externos, reprodução visual das animações e funcionamento de projetos externos não são comprovados por esse fluxo. A identidade visual Cronos23 permanece conforme aprovada; estudos demonstrativos devem estar identificados como conceitos pessoais.
+A verificação automática não confirma que links externos estão ativos nem comprova o funcionamento de sites de demonstração. Quando necessário, confira esses endereços separadamente. O banner é uma arte de apresentação e não representa uma instalação ou equipamento de cliente.
 
-Novos projetos devem ter verificações próprias conforme a linguagem, o gerenciador de pacotes e os comandos existentes. Não copiar pipelines com instalação, build ou testes inexistentes.
+Novos projetos devem ter verificações adequadas à linguagem e às ferramentas que realmente utilizam. Não copie etapas de instalação, build ou testes que não existam no projeto.
