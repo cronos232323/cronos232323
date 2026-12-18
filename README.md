@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 <p align="center">
   <img src="assets/jr23-logo-github.png" width="180" alt="JR23 — sites e sistemas web" />
 </p>
