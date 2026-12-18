@@ -1,74 +1,39 @@
+Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 <p align="center">
-  <a href="https://cronos23-portfolio.jrmarcelo23.chatgpt.site/">
-    <picture>
-      <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/banner-readme-cronos23-mobile-v3.png" />
-      <source media="(max-width: 600px)" srcset="assets/banner-readme-cronos23-mobile-v3.gif" />
-      <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-readme-cronos23-gold-v2.png" />
-      <img src="assets/banner-readme-cronos23-gold-v2.gif" alt="Cronos23 — Claudecir Marcelo Junior. Tecnologia que conecta. Soluções que simplificam. TI, redes, dados e automação em Criciúma, SC." width="100%" />
-    </picture>
-  </a>
+  <img src="assets/jr23-logo-github.png" width="180" alt="JR23 — sites e sistemas web" />
 </p>
 
-# Claudecir Marcelo Junior
+<h1 align="center">Claudecir Marcelo Junior</h1>
 
-**Cronos23** · Meu codinome em projetos de tecnologia.
+<p align="center"><strong>JR23 · Sites e sistemas web</strong><br>Criciúma, SC</p>
 
-**TI, redes e automação aplicadas a problemas reais.**
+Desenvolvo sites e sistemas web para negócios e ajudo a organizar computadores, redes e a infraestrutura de TI. Na JR23, começo entendendo a necessidade e proponho uma solução clara, prática e possível de manter.
 
-Meu foco é simplificar rotinas, organizar informações e desenvolver soluções úteis. Tenho interesse em infraestrutura, segurança defensiva e desenvolvimento de ferramentas que tornem a tecnologia mais acessível no dia a dia.
+<p align="center">
+  <a href="https://www.jr23.com.br/"><strong>Conheça a JR23</strong></a> ·
+  <a href="https://www.jr23.com.br/#contato">Converse sobre um projeto</a> ·
+  <a href="https://clientes.jr23.com.br/">Veja demonstrações</a>
+</p>
 
-Tenho 8 anos de experiência em telecomunicações, com atuação em redes, telefonia e internet.
+## O que desenvolvo
 
-Tenho também 4 anos de experiência em TI na Tecnnic, apoiando processos e usuários no ambiente corporativo.
+- **Sites para negócios:** páginas de apresentação, sites institucionais e galerias.
+- **Sistemas web:** ferramentas sob medida para organizar informações e rotinas.
+- **Computadores e redes:** manutenção, conectividade e infraestrutura de rede para empresas.
+- **Organização de TI:** inventário, documentação e orientação sobre backup e recuperação.
 
-## Portfólio profissional · Cronos23
+## Projetos em demonstração
 
-<a href="https://cronos23-portfolio.jrmarcelo23.chatgpt.site/">
-  <picture>
-    <source media="(max-width: 600px)" srcset="assets/portfolio-cronos23-v13-mobile.jpg" />
-    <img src="assets/portfolio-cronos23-v13-desktop.jpg" alt="Arte atual de abertura do portfólio Cronos23: logo branco e dourado, cidade e montanhas inspiradas em Criciúma." width="100%" />
-  </picture>
-</a>
+- [Irmãos Medeiros](https://clientes.jr23.com.br/irmaosmedeiros/) · site para oficina automotiva.
+- [Chalé Guadalupe](https://clientes.jr23.com.br/chale-guadalupe/) · apresentação de hospedagem.
+- [Caktha](https://clientes.jr23.com.br/caktha/) · demonstração de site para clínica.
 
-[**Acesse meu portfólio profissional →**](https://cronos23-portfolio.jrmarcelo23.chatgpt.site/)
+## Como trabalho
 
-Conheça minha atuação em TI, infraestrutura, dados, segurança eletrônica e automação de ambientes, além dos projetos apresentados e canais de contato.
+1. Entendo o objetivo e o público.
+2. Alinho escopo e conteúdo antes de desenvolver.
+3. Crio uma experiência simples de usar e adequada a celular e computador.
+4. Confiro o resultado e organizo a entrega para facilitar a continuidade.
 
-Para facilitar o primeiro contato, o site oferece quatro caminhos por necessidade: conectividade, computadores e continuidade, segurança e automação, e dados. Também inclui respostas a dúvidas frequentes. Os atalhos levam ao formulário, que prepara uma mensagem para a pessoa revisar antes de abrir o WhatsApp; o site não armazena os dados nem envia mensagens automaticamente.
+<p align="center"><sub>JR23 · Desenvolvimento web · Criciúma, SC</sub></p>
 
-## Conhecimentos e atuação
-
-| Área | Conhecimentos e aplicação |
-| :--- | :--- |
-| Telecomunicações e redes | Redes físicas, cabeamento, Wi-Fi, telefonia e internet. |
-| TI e infraestrutura | Suporte, diagnóstico, formatação de computadores e notebooks, Windows e Windows Server. |
-| Backup e continuidade | Veeam, rotinas de backup e recuperação de dados. |
-| Segurança eletrônica e automação | CFTV, portões e automação de casas e ambientes. |
-| Dados e processos | BI, conexões com bancos de dados, tratamento e organização de informações. |
-| Segurança defensiva | Boas práticas, prevenção e análise responsável. |
-| Documentação | Instruções, processos, inventários e registros para facilitar a manutenção. |
-| Desenvolvimento e comunicação | Apoio no desenvolvimento de ferramentas, automações e materiais de comunicação e marketing. |
-
-Atuação em Criciúma, SC, conectando experiência prática e tecnologia para simplificar o dia a dia.
-
-## Como conduzo meus projetos
-
-- Entender o problema antes de escolher a ferramenta.
-- Priorizar clareza, usabilidade e manutenção.
-- Validar o que foi implementado e documentar suas limitações.
-- Compartilhar apenas conteúdo adequado à divulgação pública.
-
-## Contato
-
-- **E-mail:** [clashcronos23@gmail.com](mailto:clashcronos23@gmail.com)
-- **Telefone / WhatsApp:** [+55 (48) 99902-2204](https://wa.me/5548999022204)
-
-## Por aqui
-
-Este espaço reúne meus interesses técnicos e minha evolução em projetos pessoais. Novos trabalhos públicos serão apresentados com contexto, documentação e instruções de uso.
-
-[Organização dos projetos pessoais](docs/ORGANIZACAO-GITHUB.md) · [Modelo para novos projetos](modelos/projeto-pessoal/README.md)
-
----
-
-<p align="center"><sub>Aprender, construir e melhorar — um projeto por vez.</sub></p>
