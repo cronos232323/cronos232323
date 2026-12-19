@@ -13,7 +13,7 @@ Desenvolvo sites e sistemas web para negócios e ajudo a organizar computadores,
 <p align="center">
   <a href="https://www.jr23.com.br/#contato"><strong>Converse sobre um projeto</strong></a> ·
   <a href="https://www.jr23.com.br/">Conheça a JR23</a> ·
-  <a href="https://clientes.jr23.com.br/">Veja demonstrações</a>
+  <a href="https://github.com/cronos232323#projetos-em-demonstração">Veja demonstrações</a>
 </p>
 
 ## O que desenvolvo
