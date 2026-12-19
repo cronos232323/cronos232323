@@ -11,8 +11,8 @@
 Desenvolvo sites e sistemas web para negócios e ajudo a organizar computadores, redes e a infraestrutura de TI. Na JR23, começo entendendo a necessidade e proponho uma solução clara, prática e possível de manter.
 
 <p align="center">
-  <a href="https://www.jr23.com.br/"><strong>Conheça a JR23</strong></a> ·
-  <a href="https://www.jr23.com.br/#contato">Converse sobre um projeto</a> ·
+  <a href="https://www.jr23.com.br/#contato"><strong>Converse sobre um projeto</strong></a> ·
+  <a href="https://www.jr23.com.br/">Conheça a JR23</a> ·
   <a href="https://clientes.jr23.com.br/">Veja demonstrações</a>
 </p>
 
